@@ -1,5 +1,7 @@
 # enhancephoto-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-yangjwlove-dev-enhancephoto-mcp-03bce20e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-yangjwlove-dev-enhancephoto-mcp-03bce20e)
+
 [![EnhancePhoto Image Prep MCP server](https://glama.ai/mcp/servers/yangjwlove-dev/enhancephoto-mcp/badges/card.svg)](https://glama.ai/mcp/servers/yangjwlove-dev/enhancephoto-mcp)
 
 A local, offline [Model Context Protocol (MCP)](https://modelcontextprotocol.io) server for image inspection, print DPI calculation, quality diagnostics, integer pixel-art upscaling, and web image optimization.
